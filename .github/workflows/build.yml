@@ -8,7 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,8 +24,8 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           api-level: 34
-          build-tools: 34.0.0
-          cmdline-tools: latest
+          cmdline-tools-version: latest
+          accept-android-sdk-licenses: true   # ← KEY FIX: auto-accept licenses
 
       - name: Download Inter Fonts
         run: |
