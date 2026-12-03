@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Spatial Contacts</string>
+    <string name="add_contact">Add Contact</string>
+    <string name="edit_contact">Edit Contact</string>
+    <string name="delete_contact">Delete Contact</string>
+    <string name="save_contact">Save Contact</string>
+    <string name="cancel">Cancel</string>
+    <string name="name">Name</string>
+    <string name="role">Role</string>
+    <string name="company">Company</string>
+    <string name="phone">Phone</string>
+    <string name="email">Email</string>
+    <string name="notes">Notes</string>
+    <string name="photo">Photo</string>
+    <string name="tap_to_change_photo">Tap to change photo</string>
+    <string name="no_contacts_yet">No contacts yet</string>
+    <string name="add_first_contact">Tap the + button to add your first contact</string>
+    <string name="link_mode_active">Link mode: %1$s</string>
+    <string name="link_mode_hint">Tap another node to connect · Drag to empty space to move · Back to cancel</string>
+    <string name="settled">Settled</string>
+    <string name="contacts_count">%1$d contacts · %2$d connections</string>
+    <string name="call">Call</string>
+    <string name="email_action">Email</string>
+    <string name="delete_confirmation">Delete this contact?</string>
+    <string name="required_field">Required field</string>
+    <string name="enter_name">Enter name</string>
+    <string name="enter_role">Enter role</string>
+    <string name="enter_company">Enter company</string>
+    <string name="enter_phone">Enter phone</string>
+    <string name="enter_email">Enter email</string>
+    <string name="enter_notes">Enter notes</string>
+</resources>

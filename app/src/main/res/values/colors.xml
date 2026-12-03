@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light theme colors -->
+    <color name="background_light">#FFFFFFFF</color>
+    <color name="surface_light">#99FFFFFF</color>
+    <color name="surface_border_light">#FFE0E0E0</color>
+    <color name="primary_text_light">#FF0A0A0A</color>
+    <color name="secondary_text_light">#FF6E6E6E</color>
+    <color name="tertiary_text_light">#FF9E9E9E</color>
+    <color name="accent_light">#FF00FF87</color>
+    <color name="accent_subtle_light">#1F00FF87</color>
+    <color name="accent_muted_light">#4D00FF87</color>
+    <color name="node_fill_light">#0F0A0A0A</color>
+    <color name="node_stroke_light">#400A0A0A</color>
+    <color name="node_focused_stroke_light">#FF00FF87</color>
+    <color name="link_color_light">#260A0A0A</color>
+    <color name="link_focused_color_light">#9900FF87</color>
+    <color name="destructive_light">#E6FF3B30</color>
+    <color name="destructive_surface_light">#1FFF3B30</color>
+    <color name="overlay_light">#660A0A0A</color>
+    <color name="scrim_light">#990A0A0A</color>
+
+    <!-- Dark theme colors -->
+    <color name="background_dark">#FF0A0A0A</color>
+    <color name="surface_dark">#991C1C1E</color>
+    <color name="surface_border_dark">#FF3A3A3C</color>
+    <color name="primary_text_dark">#FFFFFFFF</color>
+    <color name="secondary_text_dark">#FF9E9E9E</color>
+    <color name="tertiary_text_dark">#FF6E6E6E</color>
+    <color name="accent_dark">#FF00D4FF</color>
+    <color name="accent_subtle_dark">#1F00D4FF</color>
+    <color name="accent_muted_dark">#4D00D4FF</color>
+    <color name="node_fill_dark">#0FFFFFFFF</color>
+    <color name="node_stroke_dark">#40FFFFFF</color>
+    <color name="node_focused_stroke_dark">#FF00D4FF</color>
+    <color name="link_color_dark">#1FFFFFFF</color>
+    <color name="link_focused_color_dark">#9900D4FF</color>
+    <color name="destructive_dark">#E6FF453A</color>
+    <color name="destructive_surface_dark">#1FFF453A</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="scrim_dark">#B3000000</color>
+
+    <!-- Common -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF0A0A0A</color>
+    <color name="transparent">#00000000</color>
+</resources>
